@@ -13,53 +13,86 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
 
-👋 About Me
+# Vontavius Hurd
+---
 
-I’m Vontavius Hurd, an AI strategist, entrepreneur, and technology innovator focused on making emerging technology practical and accessible.
+## 👋 About Me
 
-My work centers on artificial intelligence, automation, and application development. I’ve designed AI-assisted applications, developed business workflows, and explored ways to connect technology to real-world challenges. I enjoy working at the intersection of strategy and implementation, turning ideas into systems that people can actually use.
+I'm Vontavius Hurd, an AI strategist, entrepreneur, and technology innovator focused on making emerging technology practical and accessible.
 
-I’m also building my cybersecurity foundation through structured learning, independent research, and hands-on practice. My growing interests include penetration testing, application security, vulnerability assessment, and the intersection of AI and cybersecurity.
+My work centers on artificial intelligence, automation, and application development. I've designed AI-assisted applications, developed business workflows, and explored ways to connect technology to real-world challenges. I enjoy working at the intersection of strategy and implementation, turning ideas into systems that people can actually use.
 
-Beyond building technology, I’m passionate about helping people and organizations understand how to use it effectively. Through my work as a speaker and consultant, I aim to make complex technology more approachable and actionable.
+I'm also developing my cybersecurity knowledge through structured learning, independent research, and hands-on practice. My growing interests include penetration testing, application security, vulnerability assessment, and the intersection of AI and cybersecurity.
 
-My focus is simple: understand the technology, put it to work, and keep learning how to build better.
+Beyond building technology, I'm passionate about helping people and organizations understand how to use it effectively. Through my work as a speaker and consultant, I aim to make complex technology more approachable and actionable.
 
-🔐 Featured Projects
+**My focus is simple: understand the technology, put it to work, and keep learning how to build better.**
 
-My portfolio will highlight practical implementations, technical experiments, and documented learning projects.
+---
 
-Project	Description
-AI & Business Automation	Practical workflow automation and systems integration designed to reduce repetitive business processes.
-AI-Assisted Application Development	Applications explored and developed with AI-assisted tools, documenting architecture, implementation, and testing.
-Cybersecurity Learning Labs	Authorized hands-on exercises documenting security concepts, methodology, observations, and remediation.
-AI & Cybersecurity Research	Exploring responsible ways AI can support security research, analysis, and operational workflows.
+## 🔐 Featured Projects
 
-🛠️ Core Areas of Focus
+My portfolio highlights practical implementations, technical experiments, and documented learning projects.
 
-* Artificial Intelligence & AI Strategy
-* AI-Assisted Application Development
-* Intelligent Automation & AI Agents
-* Business Process Automation
-* Systems Integration & Workflow Design
-* Cybersecurity Fundamentals
-* Application Security
-* Penetration Testing Methodology
-* AI Security & Emerging Technologies
+| Project | Description |
+|---|---|
+| **Business Onboarding Automation** | Workflow automation connecting business tools to streamline client onboarding and reduce repetitive manual processes. |
+| **Real Estate CRM Application** | An AI-assisted application project exploring practical CRM functionality and real-estate workflows. |
+| **Muse Intelligence Architecture** | An experimental approach to AI-assisted monitoring, business intelligence, and opportunity discovery. |
 
-🎓 Learning & Development
+*Project documentation and additional technical repositories are being developed.*
 
-Google Cybersecurity Certificate
-Developing foundational knowledge in cybersecurity, risk management, network security, and security operations through structured training.
+---
 
-Google AI Professional Certificate
-Professional development in practical AI applications and productivity.
+## 🛠️ Core Areas of Focus
 
-🌐 Connect
+| Artificial Intelligence | Technology & Development |
+|---|---|
+| AI Strategy & Implementation | AI-Assisted Application Development |
+| Intelligent Automation | Systems Integration |
+| AI Agents & Workflows | Application Prototyping |
+| AI Research & Experimentation | Emerging Technology |
 
-* Website: VontaviusHurd.com
-* GitHub: @Vontaviushurd
+| Cybersecurity | Technical Exploration |
+|---|---|
+| Cybersecurity Fundamentals | Application Security |
+| Vulnerability Assessment Concepts | Penetration-Testing Methodology |
+| Security Research | AI Security |
 
-Building practical solutions. Exploring what’s possible. Continuously improving.
+---
+
+## 🎓 Certifications
+
+**Google AI Professional Certificate**
+
+Professional development focused on applying artificial intelligence to practical tasks, workflows, and productivity.
+
+---
+
+## 🔎 Cybersecurity Learning
+
+I'm expanding my technical knowledge through structured study, independent research, and authorized hands-on practice.
+
+Areas of interest include:
+
+- Cybersecurity fundamentals and risk management
+- Network and application security
+- Vulnerability assessment
+- Penetration-testing methodology
+- AI security and responsible AI implementation
+
+As I complete practical exercises, I'll document the environment, scope, methodology, observations, remediation, and lessons learned.
+
+All security testing will be conducted in environments where I have authorization.
+
+---
+
+## 🌐 Connect With Me
+
+- **Website:** [VontaviusHurd.com](https://vontaviushurd.com)
+- **GitHub:** [@Vontaviushurd](https://github.com/Vontaviushurd)
+
+---
+
+*Building practical solutions. Exploring what's possible. Continuously improving.*
