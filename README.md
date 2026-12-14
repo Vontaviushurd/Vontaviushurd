@@ -1,7 +1,6 @@
 # Vontavius Hurd
 
-### AI Strategist | Cybersecurity | Technology Innovation
-
+### AI Strategist | Cybersecurity | IT Professional
 ---
 
 ## 👋 About Me
