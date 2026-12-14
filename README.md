@@ -78,6 +78,7 @@ All security testing will be conducted in environments where I have authorizatio
 
 - **Website:** [VontaviusHurd.com](https://vontaviushurd.com)
 - **GitHub:** [@Vontaviushurd](https://github.com/Vontaviushurd)
+- **Linkedin:**[Vontavius Hurd|(https://linkedin.com/in/vontaviushurd)
 
 ---
 
