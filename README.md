@@ -1,6 +1,7 @@
 # Vontavius Hurd
 
-### AI Strategist | Cybersecurity | IT Professional
+### AI Strategist | Cybersecurity | Technology Innovation
+
 ---
 
 ## 👋 About Me
@@ -9,7 +10,7 @@ I'm Vontavius Hurd, an AI strategist, entrepreneur, and technology innovator foc
 
 My work centers on artificial intelligence, automation, and application development. I've designed AI-assisted applications, developed business workflows, and explored ways to connect technology to real-world challenges. I enjoy working at the intersection of strategy and implementation, turning ideas into systems that people can actually use.
 
-I'm also developing my cybersecurity knowledge through structured learning, independent research, and hands-on practice. My growing interests include penetration testing, application security, vulnerability assessment, and the intersection of AI and cybersecurity.
+I'm also developing my cybersecurity knowledge through structured learning, independent research, and hands-on practice. My growing interests include application security, vulnerability assessment, and the intersection of AI and cybersecurity.
 
 Beyond building technology, I'm passionate about helping people and organizations understand how to use it effectively. Through my work as a speaker and consultant, I aim to make complex technology more approachable and actionable.
 
@@ -19,15 +20,13 @@ Beyond building technology, I'm passionate about helping people and organization
 
 ## 🔐 Featured Projects
 
-My portfolio highlights practical implementations, technical experiments, and documented learning projects.
+My portfolio highlights practical implementations, product strategy, technical experiments, and documented learning projects.
 
 | Project | Description |
 |---|---|
-| **Business Onboarding Automation** | Workflow automation connecting business tools to streamline client onboarding and reduce repetitive manual processes. |
-| **Real Estate CRM Application** | An AI-assisted application project exploring practical CRM functionality and real-estate workflows. |
+| [**Business Onboarding Automation**](https://github.com/Vontaviushurd/business-onboarding-automation) | A tested HubSpot-to-Google Drive workflow that automatically creates a client folder structure when a deal is marked Closed Won. |
+| [**Brokerage Operations Platform**](projects/brokerage-operations-platform/README.md) | An AI-assisted SaaS product case study focused on product strategy and the development of an accessible operations platform for real estate brokerages. The application remains in development and its features are not yet independently verified. |
 | **Muse Intelligence Architecture** | An experimental approach to AI-assisted monitoring, business intelligence, and opportunity discovery. |
-
-*Project documentation and additional technical repositories are being developed.*
 
 ---
 
@@ -78,8 +77,8 @@ All security testing will be conducted in environments where I have authorizatio
 
 - **Website:** [VontaviusHurd.com](https://vontaviushurd.com)
 - **GitHub:** [@Vontaviushurd](https://github.com/Vontaviushurd)
-- **Linkedin:** Vontavius Hurd (https://linkedin.com/in/vontaviushurd)
+- **LinkedIn:** [Vontavius Hurd](https://linkedin.com/in/vontaviushurd)
 
 ---
 
-*Building practical solutions. Exploring what's possible. Continuously improving.
+*Building practical solutions. Exploring what's possible. Continuously improving.*
