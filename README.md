@@ -26,7 +26,8 @@ My portfolio highlights practical implementations, product strategy, technical e
 |---|---|
 | [**Business Onboarding Automation**](https://github.com/Vontaviushurd/business-onboarding-automation) | A tested HubSpot-to-Google Drive workflow that automatically creates a client folder structure when a deal is marked Closed Won. |
 | [**Brokerage Operations Platform**](projects/brokerage-operations-platform/README.md) | An AI-assisted SaaS product case study focused on product strategy and the development of an accessible operations platform for real estate brokerages. The application remains in development and its features are not yet independently verified. |
-| **Muse Intelligence Architecture** | An experimental approach to AI-assisted monitoring, business intelligence, and opportunity discovery. |
+| [**Muse Intelligence Architecture**](projects/muse-intelligence-architecture/README.md) | An experimental, human-supervised architecture for coordinating AI assistants, business intelligence, and opportunity workflows. |
+| [**AI-Powered Real Estate Receptionist**](projects/ai-real-estate-receptionist/README.md) | A simulation-tested conversational AI prototype for after-hours buyer and seller intake, real-time appointment scheduling, and calendar integration. Live phone deployment and end-to-end CRM validation remain pending. |
 
 ---
 
